@@ -50,7 +50,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={`${styles.skills} fullWidth`}>
+      <section className={styles.skills}>
         <h2 className={styles.sectionTitle}>Key Skills</h2>
         <div className={styles.skillsGrid}>
           {skillCategories.map((cat) => (

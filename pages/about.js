@@ -59,7 +59,7 @@ const education = [
 
 export default function About() {
   return (
-    <div style={{padding:10}}>
+    <>
       <Head>
         <title>About | Salim Jamal Salim</title>
         <meta name="description" content="About Salim Jamal Salim - Cloud & Application Support Engineer" />
@@ -126,7 +126,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className={`${styles.experience} fullWidth`}>
+      <section className={styles.experience}>
         <h2 className={styles.sectionTitle}>Experience</h2>
         <div className={styles.timeline}>
           {experience.map((exp, i) => (
@@ -154,6 +154,6 @@ export default function About() {
           ))}
         </div>
       </section>
-    </div>
+    </>
   );
 }
