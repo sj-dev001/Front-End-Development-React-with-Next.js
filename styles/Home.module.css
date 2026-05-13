@@ -1,0 +1,148 @@
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+}
+
+.heroContent {
+  max-width: 800px;
+}
+
+.heroName {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.heroAccent {
+  color: #e94560;
+}
+
+.heroTitle {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+.heroDescription {
+  font-size: 1.1rem;
+  color: #aaa;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+.heroLinks {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.heroLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s;
+}
+
+.heroLinkPrimary {
+  background: #e94560;
+  color: #fff;
+}
+
+.heroLinkPrimary:hover {
+  background: #d63851;
+  transform: translateY(-2px);
+}
+
+.heroLinkSecondary {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #e94560;
+}
+
+.heroLinkSecondary:hover {
+  background: #e94560;
+  transform: translateY(-2px);
+}
+
+.skills {
+  padding: 4rem 0;
+  background: #fff;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.skillCard {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #e94560;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skillCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.skillTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.75rem;
+}
+
+.skillList {
+  list-style: none;
+}
+
+.skillItem {
+  font-size: 0.9rem;
+  color: #555;
+  padding: 0.25rem 0;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.skillItem::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #e94560;
+}
+
+@media (max-width: 768px) {
+  .heroName {
+    font-size: 2.2rem;
+  }
+
+  .heroTitle {
+    font-size: 1.1rem;
+  }
+
+  .heroDescription {
+    font-size: 0.95rem;
+  }
+
+  .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+}
