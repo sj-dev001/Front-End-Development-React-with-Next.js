@@ -27,6 +27,7 @@
   border-radius: 50%;
   border: 4px solid #e94560;
   margin-bottom: 1rem;
+  overflow: hidden;
 }
 
 .profileName {

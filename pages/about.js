@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import Image from 'next/image';
 import styles from '../styles/About.module.css';
 
 const experience = [
@@ -58,7 +59,7 @@ const education = [
 
 export default function About() {
   return (
-    <>
+    <div style={{padding:10}}>
       <Head>
         <title>About | Salim Jamal Salim</title>
         <meta name="description" content="About Salim Jamal Salim - Cloud & Application Support Engineer" />
@@ -70,20 +71,14 @@ export default function About() {
           <div className={styles.aboutGrid}>
             <div className={styles.profileSection}>
               <div className={styles.profileImage}>
-                <div style={{
-                  width: '100%',
-                  paddingBottom: '100%',
-                  borderRadius: '50%',
-                  background: 'linear-gradient(135deg, #1a1a2e, #0f3460)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  color: '#fff',
-                  fontSize: '4rem',
-                  fontWeight: 700,
-                }}>
-                  S
-                </div>
+                <Image
+                  src="/images/salim-pic.png"
+                  alt="Salim Jamal Salim"
+                  width={250}
+                  height={250}
+                  style={{ borderRadius: '50%', objectFit: 'cover' }}
+                  priority
+                />
               </div>
               <h3 className={styles.profileName}>Salim Jamal Salim</h3>
               <p className={styles.profileLocation}>Dublin, Ireland</p>
@@ -159,6 +154,6 @@ export default function About() {
           ))}
         </div>
       </section>
-    </>
+    </div>
   );
 }
