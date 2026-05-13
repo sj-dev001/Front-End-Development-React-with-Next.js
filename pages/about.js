@@ -131,7 +131,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className={styles.experience}>
+      <section className={`${styles.experience} fullWidth`}>
         <h2 className={styles.sectionTitle}>Experience</h2>
         <div className={styles.timeline}>
           {experience.map((exp, i) => (

@@ -29,7 +29,7 @@ export default function Home() {
         <meta name="description" content="Cloud & Application Support Engineer | Fullstack Developer" />
       </Head>
 
-      <section className={styles.hero}>
+      <section className={`${styles.hero} fullWidth`}>
         <div className={styles.heroContent}>
           <h1 className={styles.heroName}>
             Hi, I&apos;m <span className={styles.heroAccent}>Salim Jamal Salim</span>
@@ -50,7 +50,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={styles.skills}>
+      <section className={`${styles.skills} fullWidth`}>
         <h2 className={styles.sectionTitle}>Key Skills</h2>
         <div className={styles.skillsGrid}>
           {skillCategories.map((cat) => (
